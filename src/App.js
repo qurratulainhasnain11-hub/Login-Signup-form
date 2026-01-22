@@ -1,11 +1,9 @@
-import logo from "./logo.svg";
-import "./App.css";
-import Counter from "./Components/Counter";
+import ToggleButton from "./Togglebutton";
 
 function App() {
   return (
     <div>
-      <Counter />
+      <ToggleButton />
     </div>
   );
 }
